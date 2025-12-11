@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Random Number + Circular Progress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="heading"> Live Number + Circular Progress</h2>
+<p class="sub">Start → progress runs. Stop → pause. Start again → resume from same spot.</p>
+
+<div class="main-box">
+  
+  <!-- Left : Random Number -->
+  <div class="left-box">
+      <div id="numberBox">0</div>
+      <p>Random number (updates each second while running)</p>
+
+      <div class="btns">
+        <button id="startBtn" class="green">Start</button>
+        <button id="stopBtn" class="grey">Stop</button>
+        <button id="resetBtn" class="red">Reset</button>
+      </div>
+  </div>
+
+  <!-- Right : Circle -->
+  <div class="circle-container">
+      <div class="outer">
+         <div class="inner">
+            <div id="progressText">0%</div>
+         </div>
+      </div>
+      <p id="status">Idle</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

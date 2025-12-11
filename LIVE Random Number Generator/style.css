@@ -1,0 +1,94 @@
+body {
+  background: #0d1224;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.heading {
+  font-size: 32px;
+  margin-top: 20px;
+}
+.sub {
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+/* Main layout */
+.main-box {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Random Number Box */
+.left-box {
+  width: 50%;
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+#numberBox {
+  font-size: 70px;
+  font-weight: bold;
+  width: 130px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #00ffaa;
+}
+
+/* Buttons */
+.btns {
+  margin-top: 20px;
+}
+button {
+  padding: 10px 25px;
+  font-size: 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+.green { background: #00c46b; }
+.grey  { background: #444; }
+.red   { background: #ff4b4b; }
+
+/* Circular Progress */
+.circle-container {
+  width: 40%;
+  text-align: center;
+}
+
+.outer {
+  height: 220px;
+  width: 220px;
+  border-radius: 50%;
+  padding: 20px;
+  background: conic-gradient(#00ffaa 0deg, #1b1b1b 0deg);
+}
+
+.inner {
+  height: 180px;
+  width: 180px;
+  background: #0d1224;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#progressText {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#status {
+  margin-top: 10px;
+  opacity: 0.8;
+  }
